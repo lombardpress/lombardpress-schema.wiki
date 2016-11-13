@@ -14,14 +14,24 @@ XML-files are indented two spaces.
 
 Wrong:
 ``` xml
-» » » </constraintSpec>$
-» » » <valList type="semi" mode="add">$
+<revisionDesc status="draft">$
+» <listChange>$
+» » <change when="2015-11-11" status="draft" n="0.0.0">$
+» » » <p>Created file for the first time.</p>$
+» » </change>$
+» </listChange>$
+</revisionDesc>$
 ```
 
 Correct:
 ``` xml
-······</constraintSpec>$
-······<valList type="semi" mode="add">$
+<revisionDesc status="draft">$
+··<listChange>$
+····<change when="2015-11-11" status="draft" n="0.0.0">$
+······<p>Created file for the first time.</p>$
+····</change>$
+··</listChange>$
+</revisionDesc>$
 ```
 
 
